@@ -1,4 +1,4 @@
-package com.sep.authenticationauthorization.configuration.dto.user;
+package com.sep.authenticationauthorization.configuration.dto.login;
 
 import lombok.AllArgsConstructor;
 import lombok.Getter;
@@ -9,18 +9,10 @@ import lombok.Setter;
 @NoArgsConstructor
 @Getter
 @Setter
-
-public class userDto {
-
-	private Long id;
-
-	private String firstName;
-
-	private String lastName;
-
-	private String userName;
+public class LoginRequest {
 
 	private String email;
 
 	private String password;
+
 }
